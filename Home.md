@@ -22,7 +22,7 @@ Welcome to the official documentation hub for **`net2rust` (`v0.1.0`)** — a **
 
 - **[Architecture](Architecture)** — 11-crate workspace layout (`core`, `sockets`, `capture`, `lan`, `osint`, `radio`, `report`, `mcp`, `cli`, `win32`, `iced`) and `guap-kit` integration.
 - **[Network Capture, OSINT, Radio & 55-Tool Matrix](Network-Capture-OSINT-Radio-and-55-Tool-Matrix)** — Full 55-tool & 13-action matrix across all 5 domain crates.
-- **[CLI Reference](CLI-Reference)** — Global offline/capture flags, `GetNir` filtering, action invocation, and subcommands.
+- **[CLI Reference](CLI-Reference)** — Global offline/capture flags, `GuapQuery` filtering, action invocation, and subcommands.
 - **[Dual-GUI Guide (Win32 & Iced)](Dual-GUI-Guide)** — `net2rust-win32` and `net2rust-iced` features and virtualized grid usage.
 - **[GUI Framework Decision & Comparison](GUI-Framework-Decision-and-Comparison)** — Tradeoffs between WinSafe Win32 and Iced `0.14`.
 - **[MCP Server Guide](MCP-Server-Guide)** — JSON-RPC 2.0 `stdio` setup (`2024-11-05`) and all 68 MCP endpoints (`55` ro + `13` mut).

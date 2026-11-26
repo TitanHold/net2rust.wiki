@@ -14,7 +14,7 @@
 --format <FMT>        csv, tsv, json, jsonl, html, html-vertical, markdown [default: markdown]
 --out <PATH>          Write formatted report to file (or directory for batch export) [aliases: --output, --export]
 --custody-out <PATH>  Write SHA-256/SHA-512 Merkle custody manifest JSON to file [alias: --custody]
---filter <EXPR>       GetNir filter expression (e.g. "protocol == TCP AND local_port >= 443")
+--filter <EXPR>       Tabular filter expression (e.g. "protocol == TCP AND local_port >= 443")
 --sort <SPEC>         Sort specification (e.g. "port:desc", "-port", "~port", "a:asc,b:desc")
 -y, --allow-mutating  Permit policy-gated mutating ActionCommands (required for non-read-only actions)
 --dry-run             Preview mutating ActionCommands without applying OS/network changes
@@ -41,7 +41,7 @@
 ## 3. Usage Examples
 
 ```powershell
-# Inspect offline PCAP with GetNir filter and export to JSON
+# Inspect offline PCAP with GuapQuery filter and export to JSON
 net2rust capture http --pcap .\evidence\net\sample_http.pcap --format json --filter "method == GET"
 
 # Inspect offline IEEE MAC OUI vendor or GeoIP database without network traffic
