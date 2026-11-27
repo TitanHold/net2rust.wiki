@@ -21,6 +21,6 @@
 
 ### Project Links
 - [Main Repository](https://github.com/adpaolucci/net2rust)
-- [Project Hub (`guap.ca`)](https://net2rust.guap.ca)
+- [Project Hub (`guap.ca`)](https://guap.ca/net2rust/)
 - [Releases & Checksums](https://github.com/adpaolucci/net2rust/releases)
 - [Security Advisories](https://github.com/adpaolucci/net2rust/security)
