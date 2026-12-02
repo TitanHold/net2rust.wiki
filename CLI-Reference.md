@@ -30,7 +30,7 @@
 - **`lan`** — 11 ping, trace, LAN scan, WoL, NetBIOS, SMB, speedtest tools
 - **`osint`** — 10 WHOIS/RDAP, offline GeoIP/OUI, DNS, profile tools
 - **`radio`** — 10 Wi-Fi BSS/profile and Bluetooth/BLE radio tools
-- **`mcp`** — Start policy-gated MCP JSON-RPC 2.0 `stdio` server (or dump `--tools` manifest)
+- **`mcp`** — Start policy-gated MCP JSON-RPC 2.0 `stdio` server (or dump `--tools` manifest). For standalone MCP deployments with persistent `RollbackSnapshot` storage, invoke **`net2rust-mcp`** directly with `--rollback-dir <PATH>` (alongside `--offline`, `--fixture-dir`, `--pcap`, `--dry-run-only`, or `--allow-mutating`).
 - **`export`** — Export single tool or batch category/all tools with Merkle custody manifest
 - **`list-tools`** *(aliases: `list`, `catalog`)* — List all 55 tools and 13 mutating ActionCommands
 - **`gui`** — Launch native Win32 (`net2rust-win32`) or cross-platform Iced (`net2rust-iced`) GUI
