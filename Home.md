@@ -1,5 +1,7 @@
 # `net2rust` Project Wiki
 
+> **Status: Active Development — Not Ready for Public Use.** This project is under active pre-release development; APIs, CLI flags, schemas, and packaging may change without notice.
+
 Welcome to the official documentation hub for **`net2rust` (`v0.1.0`)** — a **55-tool pure-Rust network diagnostics (`sockets`), packet capture & protocol dissector (`capture`), LAN scanner & WoL/SMB/speedtest suite (`lan`), offline/live OSINT & GeoIP/OUI suite (`osint`), and Wi-Fi/Bluetooth/BLE analyzer (`radio`)**, exposing **68 policy-gated MCP endpoints (`55` read-only + `13` mutating)** alongside Dual Native GUIs (`net2rust-win32` & `net2rust-iced`).
 
 - **Repository:** <https://github.com/adpaolucci/net2rust>
