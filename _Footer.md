@@ -1,1 +1,1 @@
-**net2rust** (`v0.1.0`) • GUAP Ecosystem (`guap.ca`) • 11 Crates • 55 Tools • 68 MCP Endpoints • `guap-kit` Powered • Rust 2024 Edition • Apache-2.0 License • [Repository](https://github.com/adpaolucci/net2rust)
+**net2rust** (`v0.1.0`) • GUAP Ecosystem (`guap.ca`) • 11 Crates • 55 Tools • 68 MCP Endpoints • `guap-kit` Powered • Rust 2024 Edition • Apache-2.0 License • [Repository](https://github.com/TitanHold/net2rust)

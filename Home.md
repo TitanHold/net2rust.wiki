@@ -4,7 +4,7 @@
 
 Welcome to the official documentation hub for **`net2rust` (`v0.1.0`)** — a **55-tool pure-Rust network diagnostics (`sockets`), packet capture & protocol dissector (`capture`), LAN scanner & WoL/SMB/speedtest suite (`lan`), offline/live OSINT & GeoIP/OUI suite (`osint`), and Wi-Fi/Bluetooth/BLE analyzer (`radio`)**, exposing **68 policy-gated MCP endpoints (`55` read-only + `13` mutating)** alongside Dual Native GUIs (`net2rust-win32` & `net2rust-iced`).
 
-- **Repository:** <https://github.com/adpaolucci/net2rust>
+- **Repository:** <https://github.com/TitanHold/net2rust>
 - **Ecosystem Hub:** <https://guap.ca/net2rust/>
 - **Current Version:** `0.1.0` (`Rust 2024 Edition`, 11 crates, integrated with `guap-kit`)
 - **License:** Apache-2.0
