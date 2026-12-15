@@ -10,6 +10,8 @@ Welcome to the official documentation hub for **`net2rust` (`v0.1.0`)** — a **
 - **Current Version:** `0.1.0` (`Rust 2024 Edition`, 11 crates, integrated with `guap-kit`)
 - **License:** Apache-2.0
 
+> **Platform Support:** Windows (`x86_64`) and Linux (`x86_64`). macOS is currently not supported for the time being.
+
 ---
 
 ## Core Design Goals
